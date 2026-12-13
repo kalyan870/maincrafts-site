@@ -1,5 +1,7 @@
 # MainCrafts Multi-Page Site
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Fmaincrafts-site-181717?style=flat-square&logo=github)](https://github.com/kalyan870/maincrafts-site) [![Primary language](https://img.shields.io/badge/Primary%20language-HTML-2563eb?style=flat-square)](https://github.com/kalyan870/maincrafts-site) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://kalyan870.github.io/maincrafts-site/)
+
 <p align="center"><strong>A small static multi-page website created for the MainCrafts internship Task 2.</strong></p>
 
 <p align="center">HTML · CSS · JavaScript</p>
