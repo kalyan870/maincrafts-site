@@ -12,6 +12,12 @@
 
 This is a static internship exercise. Example contact information is part of the sample content; its contact form has no backend and does not submit messages.
 
+## Hosted site preview
+
+Current capture of the static MainCrafts homepage. The contact form is sample content and does not submit to a backend.
+
+![MainCrafts static homepage with navigation and service overview](docs/screenshots/maincrafts-live-homepage.webp)
+
 ## Project overview
 
 The site is organized into three pages: home, about, and contact. Shared styles live in `css/style.css`, and browser interactions live in `js/script.js`.
